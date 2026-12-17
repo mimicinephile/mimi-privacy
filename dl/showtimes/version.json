@@ -1,7 +1,7 @@
 {
- "version": "2026-12-17 00:44",
- "commit": "7d8245b144f48a2128c67dd1d34b65f5f274f040",
- "zip": "showtimes-7d8245b1.zip",
+ "version": "2026-12-17 13:12",
+ "commit": "63c211f2dd1c4567346ca3e839e0a3a1ee948363",
+ "zip": "showtimes-63c211f2.zip",
  "files": {
   "_run_fetch.cmd": "e9e964734002ea4bfbf6b660b346c2a7c8da3641717f57daa7156745180901e6",
   "bat_msg/fetch_all_err.txt": "ab317be93c80504280859fe9f8d6a4dba43443011803c9d6c135a9558c29f0d9",
@@ -25,7 +25,7 @@
   "fetch_hk_goldenscene.py": "832d86fa9e4e01d3527b626cbb09f77ca0228e613fe66d58c004b4ffd56252f5",
   "fetch_in89.py": "4d31cbc19cde6043254755b676c713e64edf75ca006b98a1c1b76ff8c43632c8",
   "fetch_indie_north.py": "4a77748623d2353e4c92cdfe052d8c6c0395520e1dc76076f4c87e9398a7982e",
-  "fetch_indie_south.py": "fd80fd8f023a15dd0f28d05b8643b8d629ac256254bffefb7a5bd980e622a45c",
+  "fetch_indie_south.py": "bea1c17c209837e2c5278f630eae0397607c506bd42264e25c803ab593a0e0cb",
   "fetch_miramar.py": "e2503e4776850d77c609e0c83ba1c546fe45255070811a7ffae2fbc968a34f1f",
   "fetch_miranew.py": "94c1360bb00bf42472e2d60308b9be744ed155043a56471406f2ce3286e20f2a",
   "fetch_my_gsc.py": "1dfb81c221d88ad13fe929fac7ab98eed823c8b4dd336821e7160cf9f8b1976e",
